@@ -1,0 +1,18 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+#output {
+    position: relative;
+    width: 400px;
+    height: 300px;
+    border: 1px solid #f5c6cb;
+    margin-top: 15px;
+    overflow: visible; 
+    background-color: #fffaf0;
+}
+
+.char-item {
+    position: absolute;
+    transition: all 0.3s ease;
+}

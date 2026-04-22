@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>African Surnames Blending</title>
+    <link href="blender.css" rel="stylesheet" type="text/css" />
+    <script type="text/javascript" src="blender.js" defer></script>
+</head>
+<body>
+    <h1>Mr. Surname Blender</h1> <div>
+        <span>Surname:</span>
+        <input id="surname" type="text" size="20" /> </div>
+    
+    <div>
+        <span>Font:</span>
+        <select id="font">
+            <option value="Arial">Arial</option> <option value="Comic Sans MS">Comic Sans MS</option> <option value="Times New Roman">Times New Roman</option> <option value="Verdana">Verdana</option> </select>
+
+        <span>Color:</span>
+        <select id="text-color"> <option value="Black">Black</option>
+            <option value="Red">Red</option>
+            <option value="Blue">Blue</option>
+            <option value="Green">Green</option>
+        </select>
+
+        <span>Font Size:</span>
+        <input id="font-size" type="number" placeholder="font size" value="16" style="width: 80px;" /> </div>
+    
+    <div>
+        <span>Position:</span> <input id="sequential" name="pos" type="radio" value="seq" checked="checked" /> Sequential <input id="random" name="pos" type="radio" value="rand" /> Random <input id="reverse" name="pos" type="radio" value="rev" /> Reverse </div>
+    
+    <div>
+        <span>Go:</span>
+        <button id="blend-btn" style="background-color: #8bc34a; color: white; border: none; padding: 5px 10px;">Blend Now</button> </div>
+
+    <div id="output"></div> </body>
+</html> 
